@@ -27,12 +27,16 @@ To write a Python program that sorts a dictionary's:
 5. **Display** the original and sorted dictionaries.
 6. **End the program.**
 
----
+## 🧾 Program
+    x = ('a', 'n', 'c', 5, 8, 10)
 
-## 🧪Program
-Add Code here
+    print("'n' exists in tuple:", 'n' in x)
+    print("8 exists in tuple:", 8 in x)
 
-## Sample Output
+## 📤 Output
+    'n' exists in tuple: True
+    8 exists in tuple: True
 
-## Result
+## ✅ Result
+Thus, the Python program to check the existence of the elements 'n' and 8 in a tuple using the `in` operator was executed successfully.
 
