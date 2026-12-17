@@ -27,16 +27,22 @@ To write a Python program that sorts a dictionary's:
 5. **Display** the original and sorted dictionaries.
 6. **End the program.**
 
-## 🧾 Program
-    x = ('a', 'n', 'c', 5, 8, 10)
+## 🧪 Program
+    dictionary = {'banana': 'yellow', 'apple': 'red', 'cherry': 'pink', 'mango': 'orange'}
 
-    print("'n' exists in tuple:", 'n' in x)
-    print("8 exists in tuple:", 8 in x)
+    sorted_by_keys = dict(sorted(dictionary.items()))
+    sorted_by_values = dict(sorted(dictionary.items(), key=lambda item: item[1]))
 
-## 📤 Output
-    'n' exists in tuple: True
-    8 exists in tuple: True
+    print("Original Dictionary:", dictionary)
+    print("Dictionary sorted by keys:", sorted_by_keys)
+    print("Dictionary sorted by values:", sorted_by_values)
+
+## 📤 Sample Output
+    Original Dictionary: {'banana': 'yellow', 'apple': 'red', 'cherry': 'pink', 'mango': 'orange'}
+    Dictionary sorted by keys: {'apple': 'red', 'banana': 'yellow', 'cherry': 'pink', 'mango': 'orange'}
+    Dictionary sorted by values: {'cherry': 'pink', 'apple': 'red', 'mango': 'orange', 'banana': 'yellow'}
 
 ## ✅ Result
-Thus, the Python program to check the existence of the elements 'n' and 8 in a tuple using the `in` operator was executed successfully.
+Thus, the Python program to sort a dictionary alphabetically by keys and values was executed successfully.
+
 
